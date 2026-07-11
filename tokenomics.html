@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tokenomics — $CRYPTODOG</title>
+<meta name="description" content="The sacred numbers of $CRYPTODOG: supply, allocation, and the fine print of the covenant.">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="stylesheet" href="style.css">
+<style>
+  .alloc-list{ display:flex; flex-direction:column; gap:26px; max-width:720px; }
+  .alloc-row .top{ display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:13px; margin-bottom:8px; }
+  .alloc-row .top .pct{ color:var(--candle-green); }
+  .alloc-track{ height:10px; background:var(--void-2); border:1px solid var(--line); border-radius:6px; overflow:hidden; }
+  .alloc-fill{ height:100%; background:linear-gradient(90deg, var(--candle-dim), var(--candle-green)); width:0; transition:width 1.4s cubic-bezier(.2,.7,.2,1); border-radius:6px; }
+  .alloc-row p{ color:var(--bone-dim); font-size:13.5px; margin-top:8px; }
+
+  .sacred-numbers{ display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); border:1px solid var(--line); }
+  .sacred-numbers div{ background:var(--void); padding:30px 26px; }
+  .sacred-numbers .n{ font-family:var(--font-display); font-size:30px; color:var(--gold); display:block; }
+  .sacred-numbers .l{ font-family:var(--font-mono); font-size:11px; color:var(--bone-dim); text-transform:uppercase; letter-spacing:0.1em; margin-top:8px; display:block; }
+  @media (max-width:760px){ .sacred-numbers{ grid-template-columns:1fr 1fr; } }
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><img src="assets/logo.jpg" alt="$CRYPTODOG logo"></span>
+      <span class="brand-word">CRYPTODOG<span class="ticker">$CRYPTODOG</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="prophecy.html">The Prophecy</a>
+      <a href="tokenomics.html" class="active">Tokenomics</a>
+      <a href="roadmap.html">Roadmap</a>
+      <a href="join.html">Join the Cult</a>
+    </div>
+    <a href="join.html" class="nav-cta">Enter the Shrine</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="eyebrow">Chapter Two</div>
+    <h1>Tokenomics</h1>
+    <p>No hidden taxes. No dev wallet lurking in the shadows. Just a fixed supply, a burned liquidity pool, and numbers we consider genuinely sacred.</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="sacred-numbers reveal">
+      <div><span class="n">7.77B</span><span class="l">Total Supply</span></div>
+      <div><span class="n">0 / 0</span><span class="l">Buy / Sell Tax</span></div>
+      <div><span class="n">100%</span><span class="l">LP Burned</span></div>
+      <div><span class="n">0</span><span class="l">Dev Tokens Retained</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container section-head reveal">
+    <div class="eyebrow">The Distribution</div>
+    <h2>Where the Supply Goes</h2>
+    <p>Every allocation was decided before launch and locked. Nobody, including the founders, can quietly change these numbers later.</p>
+  </div>
+  <div class="container">
+    <div class="alloc-list">
+      <div class="alloc-row reveal">
+        <div class="top"><span>Public Liquidity Pool</span><span class="pct">80%</span></div>
+        <div class="alloc-track"><div class="alloc-fill" data-pct="80"></div></div>
+        <p>The overwhelming majority, seeded directly into the pool at launch and burned so it can never be pulled.</p>
+      </div>
+      <div class="alloc-row reveal">
+        <div class="top"><span>Community & Marketing</span><span class="pct">10%</span></div>
+        <div class="alloc-track"><div class="alloc-fill" data-pct="10"></div></div>
+        <p>Funds spreading the word — CT influencers, meme competitions, and the occasional billboard shaped like a dog.</p>
+      </div>
+      <div class="alloc-row reveal">
+        <div class="top"><span>Exchange Listings</span><span class="pct">5%</span></div>
+        <div class="alloc-track"><div class="alloc-fill" data-pct="5"></div></div>
+        <p>Reserved for centralized exchange listing costs so the congregation isn't confined to one chapel.</p>
+      </div>
+      <div class="alloc-row reveal">
+        <div class="top"><span>Team (Vested)</span><span class="pct">5%</span></div>
+        <div class="alloc-track"><div class="alloc-fill" data-pct="5"></div></div>
+        <p>Locked for 12 months, vesting linearly after. The founders eat last, and eat slowly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="card reveal" style="display:grid; grid-template-columns:1fr auto; gap:24px; align-items:center;">
+      <div>
+        <div class="eyebrow">Relic Address</div>
+        <h2 style="font-size:24px; margin-top:10px;">Verify the Covenant</h2>
+        <p style="color:var(--bone-dim); margin-top:8px;">Always confirm the contract address before buying. Impostor dogs are everywhere.</p>
+      </div>
+      <div class="contract-bar" style="min-width:340px;">
+        <span class="ca-label">CA</span>
+        <code id="ca-text-2">7LkxLUhdFJeyCor9tEK8fKdvPgqGm4Z9mWpR45yvpump</code>
+        <button class="copy-btn" data-copy-target="#ca-text-2">Copy</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container section-head reveal">
+    <div class="eyebrow">The Fine Print</div>
+    <h2>Read Before You Believe</h2>
+  </div>
+  <div class="container" style="display:grid; grid-template-columns:repeat(2,1fr); gap:24px;">
+    <div class="card reveal">
+      <h3 style="font-size:18px; margin-bottom:10px;">This Is Satire, Not Securities</h3>
+      <p style="color:var(--bone-dim); font-size:14.5px;">$CRYPTODOG is a meme token with no intrinsic value or expectation of financial return. It exists for entertainment and community, nothing more.</p>
+    </div>
+    <div class="card reveal">
+      <h3 style="font-size:18px; margin-bottom:10px;">Volatility Is the Whole Point</h3>
+      <p style="color:var(--bone-dim); font-size:14.5px;">Meme coins move fast and can go to zero. Only ever risk what you can afford to lose entirely — the dog wept, you don't have to.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark"><img src="assets/logo.jpg" alt="$CRYPTODOG logo"></span>
+          <span class="brand-word">CRYPTODOG</span>
+        </div>
+        <p>A memecoin congregation dedicated to one weeping shiba and the sacred green candle he witnessed. Not financial advice. Definitely not spiritual advice either.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Scripture</h4>
+        <a href="prophecy.html">The Prophecy</a>
+        <a href="tokenomics.html">Tokenomics</a>
+        <a href="roadmap.html">Roadmap</a>
+        <a href="join.html">Join the Cult</a>
+      </div>
+      <div class="footer-col">
+        <h4>Congregate</h4>
+        <a href="#">Telegram</a>
+        <a href="#">X / Twitter</a>
+        <a href="#">Discord</a>
+        <a href="#">DexScreener</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 $CRYPTODOG. He wept first.</span>
+      <span>Meme coin. No promises, only prophecy.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  // Animate allocation bars once visible
+  const fills = document.querySelectorAll('.alloc-fill');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.width = entry.target.dataset.pct + '%';
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.4 });
+  fills.forEach(f => io.observe(f));
+</script>
+</body>
+</html>

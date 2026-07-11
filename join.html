@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join the Cult — $CRYPTODOG</title>
+<meta name="description" content="How to buy $CRYPTODOG and join the congregation: wallet, swap, ascend.">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="stylesheet" href="style.css">
+<style>
+  .steps{ counter-reset:step; display:flex; flex-direction:column; gap:0; max-width:760px; }
+  .step{ display:grid; grid-template-columns:56px 1fr; gap:24px; padding:28px 0; border-bottom:1px solid var(--line); }
+  .step:last-child{ border-bottom:none; }
+  .step .circle{
+    width:44px; height:44px; border-radius:50%; border:1px solid var(--gold); color:var(--gold);
+    display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-size:14px;
+  }
+  .step h3{ font-size:18px; margin-bottom:8px; }
+  .step p{ color:var(--bone-dim); font-size:14.5px; margin:0; }
+
+  .social-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:18px; }
+  .social-card{
+    background:var(--void-3); border:1px solid var(--line); border-radius:var(--radius);
+    padding:26px 20px; text-align:center; transition:border-color .3s ease, transform .3s ease;
+  }
+  .social-card:hover{ border-color:var(--candle-green); transform:translateY(-4px); }
+  .social-card .icon{ font-size:26px; margin-bottom:12px; }
+  .social-card .name{ font-family:var(--font-mono); font-size:12px; letter-spacing:0.08em; text-transform:uppercase; color:var(--bone); }
+  @media (max-width:760px){ .social-grid{ grid-template-columns:1fr 1fr; } }
+
+  .accordion-item{ border-bottom:1px solid var(--line); }
+  .accordion-trigger{
+    width:100%; text-align:left; background:none; border:none; color:var(--bone); cursor:pointer;
+    padding:22px 0; display:flex; justify-content:space-between; align-items:center; gap:16px;
+    font-family:var(--font-cinzel); font-size:17px;
+  }
+  .accordion-trigger .plus{ font-family:var(--font-mono); color:var(--candle-green); font-size:18px; transition:transform .3s ease; }
+  .accordion-item.open .plus{ transform:rotate(45deg); }
+  .accordion-panel{ max-height:0; overflow:hidden; transition:max-height .35s ease; }
+  .accordion-panel p{ color:var(--bone-dim); padding-bottom:22px; margin:0; font-size:14.5px; max-width:640px; }
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark"><img src="assets/logo.jpg" alt="$CRYPTODOG logo"></span>
+      <span class="brand-word">CRYPTODOG<span class="ticker">$CRYPTODOG</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="prophecy.html">The Prophecy</a>
+      <a href="tokenomics.html">Tokenomics</a>
+      <a href="roadmap.html">Roadmap</a>
+      <a href="join.html" class="active">Join the Cult</a>
+    </div>
+    <a href="join.html" class="nav-cta">Enter the Shrine</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="eyebrow">Chapter Four</div>
+    <h1>Join the Cult</h1>
+    <p>Initiation takes about ninety seconds and requires no chanting, though it's not discouraged. Here's exactly how to get in.</p>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <div class="contract-bar reveal" style="max-width:760px;">
+      <span class="ca-label">CA</span>
+      <code id="ca-text-3">7LkxLUhdFJeyCor9tEK8fKdvPgqGm4Z9mWpR45yvpump</code>
+      <button class="copy-btn" data-copy-target="#ca-text-3">Copy</button>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container section-head reveal">
+    <div class="eyebrow">The Ritual</div>
+    <h2>How to Buy $CRYPTODOG</h2>
+    <p>Four steps between you and the shrine. This is a real sequence — follow it in order.</p>
+  </div>
+  <div class="container">
+    <div class="steps">
+      <div class="step reveal">
+        <div class="circle">1</div>
+        <div>
+          <h3>Get a Wallet</h3>
+          <p>Download Phantom or Solflare and set up a Solana wallet. Write your seed phrase down on paper, not in a notes app — the dog can't help you if you lose it.</p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="circle">2</div>
+        <div>
+          <h3>Fund It With SOL</h3>
+          <p>Buy SOL on any major exchange and send it to your wallet address. This is what you'll swap for $CRYPTODOG.</p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="circle">3</div>
+        <div>
+          <h3>Connect to a DEX</h3>
+          <p>Head to a Solana swap platform (Jupiter, Raydium, or pump.fun), connect your wallet, and paste the contract address above.</p>
+        </div>
+      </div>
+      <div class="step reveal">
+        <div class="circle">4</div>
+        <div>
+          <h3>Swap and Ascend</h3>
+          <p>Enter the amount of SOL you want to swap, confirm the transaction, and welcome to the congregation. Screenshot your first candle.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container section-head reveal">
+    <div class="eyebrow">Gather Here</div>
+    <h2>Find the Congregation</h2>
+  </div>
+  <div class="container">
+    <div class="social-grid reveal">
+      <a class="social-card" href="#"><div class="icon">✈️</div><div class="name">Telegram</div></a>
+      <a class="social-card" href="#"><div class="icon">𝕏</div><div class="name">X / Twitter</div></a>
+      <a class="social-card" href="#"><div class="icon">🎮</div><div class="name">Discord</div></a>
+      <a class="social-card" href="#"><div class="icon">📈</div><div class="name">DexScreener</div></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container section-head reveal">
+    <div class="eyebrow">Frequently Prayed Questions</div>
+    <h2>Before You Ask</h2>
+  </div>
+  <div class="container">
+    <div class="accordion reveal" style="max-width:760px;">
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          Is $CRYPTODOG an investment?<span class="plus">+</span>
+        </button>
+        <div class="accordion-panel"><p>No. $CRYPTODOG is a meme token created for entertainment and community purposes. It carries no promise of profit and can lose all value. Treat it like a ticket to a very specific joke, not a retirement plan.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          Why is the supply exactly 7.77 billion?<span class="plus">+</span>
+        </button>
+        <div class="accordion-panel"><p>Seven is a number that shows up in a lot of belief systems, and repeating it three times felt appropriately over the top for a coin that worships a crying dog.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          Is the liquidity actually locked?<span class="plus">+</span>
+        </button>
+        <div class="accordion-panel"><p>The LP tokens were burned at launch, meaning nobody, including the team, can withdraw the pooled liquidity. Always verify this yourself on-chain before buying anything.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          Is there a real team behind this?<span class="plus">+</span>
+        </button>
+        <div class="accordion-panel"><p>Yes — a small group of anonymous holders who liked the image enough to build a whole ritual around it. Anonymity is common in this space; do your own research before trusting any team, ours included.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          What happens if the price drops?<span class="plus">+</span>
+        </button>
+        <div class="accordion-panel"><p>The dog cries either way. Meme coins are highly volatile and can fall sharply. Only ever put in what you can afford to lose completely.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark"><img src="assets/logo.jpg" alt="$CRYPTODOG logo"></span>
+          <span class="brand-word">CRYPTODOG</span>
+        </div>
+        <p>A memecoin congregation dedicated to one weeping shiba and the sacred green candle he witnessed. Not financial advice. Definitely not spiritual advice either.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Scripture</h4>
+        <a href="prophecy.html">The Prophecy</a>
+        <a href="tokenomics.html">Tokenomics</a>
+        <a href="roadmap.html">Roadmap</a>
+        <a href="join.html">Join the Cult</a>
+      </div>
+      <div class="footer-col">
+        <h4>Congregate</h4>
+        <a href="#">Telegram</a>
+        <a href="#">X / Twitter</a>
+        <a href="#">Discord</a>
+        <a href="#">DexScreener</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 $CRYPTODOG. He wept first.</span>
+      <span>Meme coin. No promises, only prophecy.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
